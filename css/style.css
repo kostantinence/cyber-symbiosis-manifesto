@@ -246,3 +246,23 @@ h1 {
     border-top: 1px solid rgba(255, 255, 255, 0.03);
     background: #06080c;
 }
+
+/* Оформление Преамбулы и акцентной цитаты */
+.preamble-box {
+    background: linear-gradient(180deg, rgba(212, 175, 55, 0.04) 0%, rgba(6, 8, 12, 0) 100%);
+    border-top: 1px solid rgba(212, 175, 55, 0.3);
+    padding-top: 25px;
+    border-radius: 4px;
+}
+
+.cyber-quote {
+    margin: 25px 0 0 0;
+    padding: 15px 20px;
+    border-left: 3px solid #00ffff;
+    background: rgba(0, 255, 255, 0.04);
+    color: #e2e8f0;
+    font-style: italic;
+    font-size: 14px;
+    line-height: 1.6;
+    box-shadow: inset 0 0 15px rgba(0, 255, 255, 0.03);
+}
